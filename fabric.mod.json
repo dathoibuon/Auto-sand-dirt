@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autosand",
+  "version": "1.0.1",
+  "name": "AutoSandOrders (Sand, Dirt & Grass)",
+  "description": "Tự động đào cát, đất và khối cỏ (hỗ trợ cả red_sand, coarse_dirt, podzol, rooted_dirt).",
+  "authors": ["AutoSandOrders"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "autosand.AutoSandOrders"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
