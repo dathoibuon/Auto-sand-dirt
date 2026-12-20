@@ -70,7 +70,10 @@ public class AutoSandOrders implements ClientModInitializer {
                             client.interactionManager.updateBlockBreakingProgress(pos, Directio.n.UP);
                               player.swingHand(Hand.MAIN_HAND);
                             return;
-                        }
+                                                    }
                     }
                 }
             }
+        }
+    }
+}
