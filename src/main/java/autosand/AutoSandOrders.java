@@ -67,7 +67,7 @@ public class AutoSandOrders implements ClientModInitializer {
                             pos.getZ() + 0.5
                         );
                         if (distSq <= (RANGE * RANGE)) {
-                            client.interactionManager.updateBlockBreakingProgress(pos, Directio.n.UP);
+                            client.interactionManager.updateBlockBreakingProgress(pos, Direction.UP);
                               player.swingHand(Hand.MAIN_HAND);
                             return;
                                                     }
